@@ -1,0 +1,12 @@
+fastapi==0.136.1
+uvicorn[standard]==0.38.0
+motor==3.7.1
+pydantic==2.13.4
+python-dotenv==1.2.2
+python-multipart==0.0.20
+aiofiles==24.1.0
+pymupdf==1.25.5
+langchain-text-splitters==0.3.8
+sentence-transformers==3.4.1
+faiss-cpu==1.10.0
+numpy==2.2.5
